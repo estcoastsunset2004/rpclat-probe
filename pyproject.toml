@@ -1,0 +1,6 @@
+[project]
+name = "rpclat-probe"
+version = "0.1.0"
+description = "JSON-RPC latency and block freshness probe"
+authors = [{ name = "Nora Bishop" }]
+requires-python = ">=3.10"
